@@ -1227,8 +1227,160 @@ const Q4=[{"c": "epl", "d": 1, "i": "ball", "q": "Ako sa volá domáci štadión
 {"c": "mat", "d": 1, "i": "atom", "q": "Kto zostavil periodickú sústavu prvkov?", "a": ["Dmitrij Mendelejev", "Marie Curie-Skłodowská", "Antoine Lavoisier", "Niels Bohr"], "f": "Mendelejev ju zverejnil v roku 1869 a predpovedal aj vlastnosti ešte neobjavených prvkov."}];
 
 Q.push(...Q4);
-const CATS=[['org','Organizácie'],['lid','Predstavitelia'],['osb','Osobnosti'],['svet','Svet a vlajky'],['his','História'],['trade','Trading a investovanie'],['sport','Šport'],['epl','Man United a Tottenham'],['mat','Maturita 2026']];
-const CC={org:'#3b8cff',lid:'#e0236e',osb:'#9b5cff',svet:'#13b583',his:'#f08a12',trade:'#c9930a',sport:'#ff4d2e',epl:'#da291c',mat:'#00a6a6'};
+const Q5=[{"c": "sk", "d": 1, "i": "mountain", "q": "Ktorý je najvyšší vrch Slovenska?", "a": ["Gerlachovský štít", "Lomnický štít", "Kriváň", "Rysy"], "f": "Gerlachovský štít vo Vysokých Tatrách meria 2 654 m n. m."},
+{"c": "sk", "d": 2, "i": "pin", "q": "Ktorá je najdlhšia slovenská rieka?", "a": ["Váh", "Hron", "Nitra", "Ipeľ"], "f": "Váh meria 403 km. Dunaj je dlhší, ale tvorí len hranicu a krátky úsek."},
+{"c": "sk", "d": 1, "i": "castle", "q": "Ktorý hrad patrí medzi najväčšie hradné komplexy v strednej Európe a je zapísaný v UNESCO?", "a": ["Spišský hrad", "Oravský hrad", "Trenčiansky hrad", "Bratislavský hrad"], "f": "Zrúcanina Spišského hradu zaberá plochu viac ako 4 hektáre."},
+{"c": "sk", "d": 1, "i": "pin", "q": "Koľko samosprávnych krajov má Slovensko?", "a": ["8", "6", "10", "12"], "f": "Kraje sú pomenované podľa svojich krajských miest."},
+{"c": "sk", "d": 1, "i": "pin", "q": "Ktoré je druhé najväčšie mesto Slovenska?", "a": ["Košice", "Prešov", "Žilina", "Nitra"], "f": "Košice boli v roku 2013 Európskym hlavným mestom kultúry."},
+{"c": "sk", "d": 1, "i": "person", "q": "Ktorý legendárny zbojník pochádzal z Terchovej?", "a": ["Juraj Jánošík", "Juraj Turzo", "Matúš Čák", "Imrich Thököly"], "f": "Jánošíka popravili v Liptovskom Mikuláši v roku 1713."},
+{"c": "sk", "d": 1, "i": "shield", "q": "Čo je na štátnom znaku Slovenskej republiky?", "a": ["Biely dvojkríž na modrom trojvrší v červenom štíte", "Zlatý lev na modrom štíte", "Orol s korunou", "Tri hviezdy nad riekou"], "f": "Rovnaký motív je aj na štátnej vlajke."},
+{"c": "sk", "d": 2, "i": "mountain", "q": "Ktorý je najstarší národný park na Slovensku?", "a": ["Tatranský národný park (TANAP)", "Slovenský raj", "Malá Fatra", "Pieniny"], "f": "TANAP vyhlásili v roku 1949."},
+{"c": "sk", "d": 2, "i": "mountain", "q": "Ktorá slovenská jaskyňa je známa vzácnou aragonitovou výzdobou?", "a": ["Ochtinská aragonitová jaskyňa", "Demänovská jaskyňa slobody", "Dobšinská ľadová jaskyňa", "Bystrianska jaskyňa"], "f": "Podobných jaskýň je na svete len niekoľko, je zapísaná v UNESCO."},
+{"c": "sk", "d": 1, "i": "castle", "q": "Ktoré banské mesto je zapísané v zozname UNESCO a preslávilo sa ťažbou striebra?", "a": ["Banská Štiavnica", "Banská Bystrica", "Kremnica", "Rožňava"], "f": "V roku 1762 tu vznikla Banská akadémia, jedna z prvých technických vysokých škôl na svete."},
+{"c": "sk", "d": 2, "i": "castle", "q": "Ktorá dedina so zrubovými domami pri Ružomberku je pamiatkou UNESCO?", "a": ["Vlkolínec", "Čičmany", "Ždiar", "Podbiel"], "f": "Vlkolínec je zapísaný v zozname svetového dedičstva od roku 1993."},
+{"c": "sk", "d": 1, "i": "note", "q": "Ako sa volá slovenská štátna hymna?", "a": ["Nad Tatrou sa blýska", "Hej, Slováci", "Kto za pravdu horí", "Tatry, Tatry"], "f": "Text napísal Janko Matúška v roku 1844."},
+{"c": "sk", "d": 2, "i": "person", "q": "Ktorý Slovák si dal patentovať padák?", "a": ["Štefan Banič", "Jozef Murgaš", "Ján Bahýľ", "Aurel Stodola"], "f": "Banič svoj padák predviedol a patentoval v USA v roku 1914."},
+{"c": "sk", "d": 2, "i": "person", "q": "Ktorý slovenský kňaz a vynálezca bol priekopníkom bezdrôtovej telegrafie?", "a": ["Jozef Murgaš", "Štefan Banič", "Ján Andrej Segner", "Wolfgang Kempelen"], "f": "Murgaš získal v USA viacero patentov na rádiotelegrafiu."},
+{"c": "sk", "d": 1, "i": "person", "q": "Ktorý Slovák bol astronóm, generál francúzskej armády a spoluzakladateľ Česko-Slovenska?", "a": ["Milan Rastislav Štefánik", "Andrej Hlinka", "Milan Hodža", "Ľudovít Štúr"], "f": "Štefánik zahynul pri leteckom nešťastí v roku 1919."},
+{"c": "sk", "d": 2, "i": "mountain", "q": "Na ktorom kopci je pochovaný Milan Rastislav Štefánik?", "a": ["Bradlo", "Sitno", "Kriváň", "Dumbier"], "f": "Mohylu na Bradle navrhol architekt Dušan Jurkovič."},
+{"c": "sk", "d": 1, "i": "clock", "q": "Ktorí vierozvestovia prišli na Veľkú Moravu v roku 863?", "a": ["Konštantín (Cyril) a Metod", "Gorazd a Kliment", "Benedikt a Svorad", "Vojtech a Radim"], "f": "Priniesli liturgiu v jazyku, ktorému ľudia rozumeli."},
+{"c": "sk", "d": 2, "i": "book", "q": "Ako sa volá písmo, ktoré vytvoril Konštantín pre Slovanov?", "a": ["Hlaholika", "Cyrilika", "Latinka", "Runy"], "f": "Cyriliku vytvorili až neskôr jeho žiaci a nazvali ju na jeho počesť."},
+{"c": "sk", "d": 2, "i": "crown", "q": "Ktorý panovník viedol Veľkú Moravu na vrchole jej moci?", "a": ["Svätopluk", "Pribina", "Rastislav", "Mojmír I."], "f": "Za Svätopluka siahala ríša od Čiech po Panóniu."},
+{"c": "sk", "d": 1, "i": "coin", "q": "V ktorom roku zaviedlo Slovensko euro?", "a": ["2009", "2004", "2007", "2011"], "f": "Euro nahradilo 1. januára 2009 slovenskú korunu."},
+{"c": "sk", "d": 1, "i": "coin", "q": "Aká mena platila na Slovensku pred eurom?", "a": ["Slovenská koruna", "Slovenský toliar", "Slovenský zlatý", "Česko-slovenská marka"], "f": "Kurz pri prechode bol 30,126 koruny za 1 euro."},
+{"c": "sk", "d": 3, "i": "mountain", "q": "Ktoré je najväčšie a najhlbšie pleso na Slovensku?", "a": ["Veľké Hincovo pleso", "Štrbské pleso", "Popradské pleso", "Zelené pleso"], "f": "Je hlboké vyše 50 metrov a leží v Mengusovskej doline."},
+{"c": "sk", "d": 1, "i": "trophy", "q": "V ktorom roku sa slovenskí hokejisti stali majstrami sveta?", "a": ["2002", "1998", "2000", "2012"], "f": "Vo finále v Göteborgu zdolali Rusko 4:3."},
+{"c": "sk", "d": 1, "i": "trophy", "q": "Ktorý slovenský cyklista sa stal trikrát po sebe majstrom sveta v cestných pretekoch?", "a": ["Peter Sagan", "Juraj Sagan", "Ján Svorada", "Patrik Tybor"], "f": "Peter Sagan vyhral dúhový dres v rokoch 2015, 2016 a 2017."},
+{"c": "sk", "d": 1, "i": "food", "q": "Z akého mlieka sa vyrába tradičná slovenská bryndza?", "a": ["Ovčie", "Kravské", "Kozie", "Byvolie"], "f": "Bryndza je hlavnou surovinou bryndzových halušiek."},
+{"c": "sk", "d": 2, "i": "note", "q": "V ktorej obci sa koná najstarší folklórny festival na Slovensku?", "a": ["Východná", "Detva", "Terchová", "Myjava"], "f": "Festival sa pod Tatrami koná od roku 1953."},
+{"c": "sk", "d": 1, "i": "note", "q": "Ktorý slovenský hudobný nástroj je zapísaný v zozname nehmotného dedičstva UNESCO?", "a": ["Fujara", "Gajdy", "Cimbal", "Píšťalka"], "f": "Fujara je až dvojmetrová pastierska píšťala s hlbokým tónom."},
+{"c": "sk", "d": 2, "i": "castle", "q": "Pri sútoku ktorých riek stojí hrad Devín?", "a": ["Dunaj a Morava", "Dunaj a Váh", "Váh a Nitra", "Hron a Dunaj"], "f": "Devín bol dôležitým hradiskom už vo Veľkej Morave."},
+{"c": "sk", "d": 2, "i": "castle", "q": "Ktorý zámok hostí Medzinárodný festival duchov a strašidiel?", "a": ["Bojnice", "Smolenice", "Betliar", "Červený Kameň"], "f": "Bojnický zámok je najnavštevovanejší zámok na Slovensku."},
+{"c": "sk", "d": 2, "i": "mountain", "q": "Na ktorý štít vedie lanovka z Tatranskej Lomnice?", "a": ["Lomnický štít", "Gerlachovský štít", "Kriváň", "Slavkovský štít"], "f": "Na vrchole je observatórium aj kaviareň vo výške 2 634 m."},
+{"c": "veda", "d": 1, "i": "rocket", "q": "Kto bol prvý človek vo vesmíre?", "a": ["Jurij Gagarin", "Neil Armstrong", "Alexej Leonov", "John Glenn"], "f": "Gagarin obletel Zem 12. apríla 1961."},
+{"c": "veda", "d": 1, "i": "rocket", "q": "Kto ako prvý vstúpil na povrch Mesiaca?", "a": ["Neil Armstrong", "Buzz Aldrin", "Michael Collins", "Jurij Gagarin"], "f": "Stalo sa to počas misie Apollo 11 v júli 1969."},
+{"c": "veda", "d": 1, "i": "rocket", "q": "Ktorá je najväčšia planéta slnečnej sústavy?", "a": ["Jupiter", "Saturn", "Neptún", "Zem"], "f": "Do Jupitera by sa zmestilo viac ako 1 300 Zemí."},
+{"c": "veda", "d": 1, "i": "atom", "q": "Aká je približná rýchlosť svetla vo vákuu?", "a": ["300 000 km/s", "30 000 km/s", "3 000 km/s", "3 000 000 km/s"], "f": "Presne je to 299 792 458 metrov za sekundu."},
+{"c": "veda", "d": 1, "i": "health", "q": "Kto objavil penicilín?", "a": ["Alexander Fleming", "Louis Pasteur", "Robert Koch", "Edward Jenner"], "f": "Fleming si v roku 1928 všimol, že pleseň zastavila rast baktérií."},
+{"c": "veda", "d": 1, "i": "atom", "q": "Kto je autorom teórie relativity?", "a": ["Albert Einstein", "Isaac Newton", "Niels Bohr", "Max Planck"], "f": "Špeciálnu teóriu publikoval v roku 1905, všeobecnú v roku 1915."},
+{"c": "veda", "d": 2, "i": "health", "q": "Kto v roku 1953 popísal štruktúru DNA ako dvojitú skrutkovicu?", "a": ["James Watson a Francis Crick", "Marie a Pierre Curieovci", "Gregor Mendel a Charles Darwin", "Linus Pauling a Niels Bohr"], "f": "K objavu výrazne prispeli aj snímky Rosalind Franklinovej."},
+{"c": "veda", "d": 2, "i": "health", "q": "Koľko kostí má dospelý človek?", "a": ["206", "186", "226", "312"], "f": "Novorodenec ich má viac, časť z nich neskôr zrastie."},
+{"c": "veda", "d": 2, "i": "health", "q": "Ktorý je najväčší orgán ľudského tela?", "a": ["Koža", "Pečeň", "Pľúca", "Mozog"], "f": "Koža dospelého človeka má plochu takmer 2 m²."},
+{"c": "veda", "d": 1, "i": "atom", "q": "Aký je chemický vzorec vody?", "a": ["H₂O", "CO₂", "O₂", "H₂O₂"], "f": "Molekulu vody tvoria dva atómy vodíka a jeden atóm kyslíka."},
+{"c": "veda", "d": 2, "i": "atom", "q": "Ktorý plyn tvorí najväčšiu časť zemskej atmosféry?", "a": ["Dusík", "Kyslík", "Oxid uhličitý", "Argón"], "f": "Dusík tvorí asi 78 % atmosféry, kyslík asi 21 %."},
+{"c": "veda", "d": 1, "i": "rocket", "q": "Ktorá planéta je najbližšie k Slnku?", "a": ["Merkúr", "Venuša", "Mars", "Zem"], "f": "Rok na Merkúre trvá iba 88 pozemských dní."},
+{"c": "veda", "d": 1, "i": "atom", "q": "Kto si v roku 1876 patentoval telefón?", "a": ["Alexander Graham Bell", "Thomas Edison", "Nikola Tesla", "Guglielmo Marconi"], "f": "Bell bol pôvodom Škót, ktorý pracoval v USA."},
+{"c": "veda", "d": 2, "i": "globe", "q": "Kto vynašiel World Wide Web?", "a": ["Tim Berners-Lee", "Bill Gates", "Steve Jobs", "Vint Cerf"], "f": "Navrhol ho v roku 1989 v laboratóriu CERN pri Ženeve."},
+{"c": "veda", "d": 1, "i": "atom", "q": "Čo znamená skratka CPU?", "a": ["Centrálna procesorová jednotka", "Počítačová pamäťová jednotka", "Riadiaci program používateľa", "Grafický procesor"], "f": "Procesor je „mozog“ počítača, ktorý vykonáva inštrukcie."},
+{"c": "veda", "d": 1, "i": "atom", "q": "Koľko bitov má jeden bajt?", "a": ["8", "4", "10", "16"], "f": "Jeden bajt dokáže uložiť 256 rôznych hodnôt."},
+{"c": "veda", "d": 1, "i": "person", "q": "Kto spolu s Paulom Allenom založil Microsoft?", "a": ["Bill Gates", "Steve Jobs", "Larry Page", "Mark Zuckerberg"], "f": "Microsoft vznikol v roku 1975."},
+{"c": "veda", "d": 1, "i": "atom", "q": "Ktorá firma vytvorila ChatGPT?", "a": ["OpenAI", "Google", "Anthropic", "Microsoft"], "f": "ChatGPT bol zverejnený v novembri 2022."},
+{"c": "veda", "d": 1, "i": "atom", "q": "Ktorá firma vytvorila AI asistenta Claude?", "a": ["Anthropic", "OpenAI", "Meta", "Apple"], "f": "Anthropic založili v roku 2021 bývalí pracovníci OpenAI."},
+{"c": "veda", "d": 2, "i": "person", "q": "Ktorý britský matematik pomohol prelomiť Enigmu a navrhol test strojovej inteligencie?", "a": ["Alan Turing", "Charles Babbage", "John von Neumann", "Ada Lovelace"], "f": "Turingov test skúma, či stroj dokáže v rozhovore pôsobiť ako človek."},
+{"c": "veda", "d": 1, "i": "atom", "q": "Ktorá častica má záporný elektrický náboj?", "a": ["Elektrón", "Protón", "Neutrón", "Fotón"], "f": "Protón má kladný náboj a neutrón je bez náboja."},
+{"c": "veda", "d": 2, "i": "atom", "q": "Koľko stupňov Celzia je absolútna nula?", "a": ["−273,15 °C", "−100 °C", "−459,67 °C", "0 °C"], "f": "Pri absolútnej nule by sa zastavil tepelný pohyb častíc."},
+{"c": "veda", "d": 1, "i": "globe", "q": "Čo meria Richterova stupnica?", "a": ["Silu zemetrasenia", "Rýchlosť vetra", "Tvrdosť minerálov", "Kyslosť roztokov"], "f": "Každý stupeň znamená zhruba 32-krát viac uvoľnenej energie."},
+{"c": "veda", "d": 1, "i": "person", "q": "Kto sformuloval zákon všeobecnej gravitácie?", "a": ["Isaac Newton", "Galileo Galilei", "Johannes Kepler", "Albert Einstein"], "f": "Newton ho publikoval v roku 1687 v diele Principia."},
+{"c": "veda", "d": 2, "i": "rocket", "q": "Ktorý vesmírny ďalekohľad vypustili v decembri 2021?", "a": ["James Webb", "Hubble", "Kepler", "Spitzer"], "f": "Webbov ďalekohľad pozoruje vesmír najmä v infračervenom svetle."},
+{"c": "veda", "d": 1, "i": "mountain", "q": "Ktorý prírodný minerál je najtvrdší?", "a": ["Diamant", "Kremeň", "Korund", "Topás"], "f": "Na Mohsovej stupnici tvrdosti má diamant najvyšší stupeň 10."},
+{"c": "veda", "d": 2, "i": "health", "q": "Koľko chromozómov má bežná ľudská bunka?", "a": ["46", "23", "48", "64"], "f": "Chromozómy sú usporiadané do 23 párov."},
+{"c": "veda", "d": 1, "i": "globe", "q": "Aký plyn uvoľňujú rastliny pri fotosyntéze?", "a": ["Kyslík", "Oxid uhličitý", "Dusík", "Metán"], "f": "Rastliny pritom spotrebúvajú oxid uhličitý, vodu a svetlo."},
+{"c": "veda", "d": 3, "i": "atom", "q": "Čo hovorí Mooreov zákon?", "a": ["Počet tranzistorov na čipe sa zhruba každé dva roky zdvojnásobí", "Rýchlosť internetu sa každý rok strojnásobí", "Cena pamäte rastie s jej veľkosťou", "Batérie strácajú polovicu kapacity za rok"], "f": "Pozorovanie zverejnil spoluzakladateľ Intelu Gordon Moore."},
+{"c": "veda", "d": 2, "i": "rocket", "q": "Ako sa volala prvá umelá družica Zeme?", "a": ["Sputnik 1", "Explorer 1", "Vostok 1", "Apollo 1"], "f": "Sovietsky zväz ju vypustil 4. októbra 1957."},
+{"c": "film", "d": 2, "i": "film", "q": "Ktorý z týchto filmov získal 11 Oscarov?", "a": ["Titanic", "Avatar", "Gladiátor", "Forrest Gump"], "f": "Rovnaký rekord majú aj filmy Ben Hur a Pán prsteňov: Návrat kráľa."},
+{"c": "film", "d": 1, "i": "film", "q": "Kto režíroval filmy Titanic a Avatar?", "a": ["James Cameron", "Steven Spielberg", "Ridley Scott", "Christopher Nolan"], "f": "Cameron natočil aj prvé dva diely Terminátora."},
+{"c": "film", "d": 1, "i": "film", "q": "Kto hral Jacka vo filme Titanic?", "a": ["Leonardo DiCaprio", "Brad Pitt", "Matt Damon", "Johnny Depp"], "f": "Oscara dostal DiCaprio až v roku 2016 za film Revenant."},
+{"c": "film", "d": 2, "i": "film", "q": "V ktorom filme zaznie hláška „Hasta la vista, baby“?", "a": ["Terminátor 2", "Rambo", "Predátor", "Smrtonosná zbraň"], "f": "Vyslovil ju Arnold Schwarzenegger."},
+{"c": "film", "d": 2, "i": "note", "q": "Kto zložil hudbu k Hviezdnym vojnám?", "a": ["John Williams", "Hans Zimmer", "Ennio Morricone", "Howard Shore"], "f": "Williams napísal aj hudbu k Čeľustiam, Indiana Jonesovi či Harrymu Potterovi."},
+{"c": "film", "d": 1, "i": "note", "q": "V ktorej kapele spieval Freddie Mercury?", "a": ["Queen", "The Rolling Stones", "Led Zeppelin", "Pink Floyd"], "f": "Mercury bol aj autorom mnohých najväčších hitov skupiny."},
+{"c": "film", "d": 1, "i": "note", "q": "Z ktorého mesta pochádzala skupina The Beatles?", "a": ["Liverpool", "Londýn", "Manchester", "Birmingham"], "f": "Prvé koncerty hrali v liverpoolskom klube The Cavern."},
+{"c": "film", "d": 1, "i": "note", "q": "Koho nazývajú „kráľ popu“?", "a": ["Michael Jackson", "Elvis Presley", "Prince", "Elton John"], "f": "Jackson je známy aj tanečným krokom moonwalk."},
+{"c": "film", "d": 1, "i": "note", "q": "Koho nazývajú „kráľ rokenrolu“?", "a": ["Elvis Presley", "Chuck Berry", "Little Richard", "Johnny Cash"], "f": "Elvis žil vo svojom sídle Graceland v Memphise."},
+{"c": "film", "d": 2, "i": "note", "q": "Ktorý album je považovaný za najpredávanejší v histórii?", "a": ["Thriller", "Back in Black", "The Dark Side of the Moon", "Abbey Road"], "f": "Album Michaela Jacksona vyšiel v roku 1982."},
+{"c": "film", "d": 1, "i": "note", "q": "Ktorá švédska skupina vyhrala Eurovíziu v roku 1974 piesňou Waterloo?", "a": ["ABBA", "Roxette", "Europe", "Ace of Base"], "f": "Názov ABBA tvoria začiatočné písmená krstných mien jej členov."},
+{"c": "film", "d": 1, "i": "note", "q": "Kto zložil Mesačnú sonátu?", "a": ["Ludwig van Beethoven", "Wolfgang Amadeus Mozart", "Johann Sebastian Bach", "Frédéric Chopin"], "f": "Názov „Mesačná“ jej dal až po Beethovenovej smrti kritik Ludwig Rellstab."},
+{"c": "film", "d": 2, "i": "note", "q": "V ktorom meste sa narodil Wolfgang Amadeus Mozart?", "a": ["Salzburg", "Viedeň", "Praha", "Mníchov"], "f": "Mozart komponoval už ako päťročný."},
+{"c": "film", "d": 1, "i": "note", "q": "Ktorá slovenská skupina nahrala hity Voda, čo ma drží nad vodou a Kaskadér?", "a": ["Elán", "Team", "Desmod", "Tublatanka"], "f": "Elán vznikol v Bratislave v roku 1969."},
+{"c": "film", "d": 1, "i": "note", "q": "Ktorý spevák získal anketu Zlatý slávik najviac ráz?", "a": ["Karel Gott", "Miroslav Žbirka", "Marika Gombitová", "Václav Neckář"], "f": "Karel Gott vyhral Zlatého slávika viac ako 40-krát."},
+{"c": "film", "d": 2, "i": "film", "q": "Ktorý česko-slovenský film natočený v Sabinove získal Oscara?", "a": ["Obchod na korze", "Ostře sledované vlaky", "Kolja", "Pacho, hybský zbojník"], "f": "Oscara za najlepší cudzojazyčný film dostal v roku 1966."},
+{"c": "film", "d": 3, "i": "film", "q": "Kto režíroval film Obchod na korze?", "a": ["Ján Kadár a Elmar Klos", "Juraj Jakubisko", "Miloš Forman", "Martin Hollý"], "f": "V hlavných úlohách hrali Jozef Kroner a Ida Kamińska."},
+{"c": "film", "d": 2, "i": "film", "q": "Ktorý bol prvý celovečerný animovaný film štúdia Disney?", "a": ["Snehulienka a sedem trpaslíkov", "Pinocchio", "Bambi", "Popoluška"], "f": "Premiéru mal v roku 1937."},
+{"c": "film", "d": 1, "i": "film", "q": "Kto hral Harryho Pottera vo filmovej sérii?", "a": ["Daniel Radcliffe", "Rupert Grint", "Tom Felton", "Elijah Wood"], "f": "Radcliffe mal pri nakrúcaní prvého filmu 11 rokov."},
+{"c": "film", "d": 1, "i": "film", "q": "V ktorej krajine nakrúcali trilógiu Pán prsteňov?", "a": ["Nový Zéland", "Írsko", "Island", "Kanada"], "f": "Režisér Peter Jackson je Novozélanďan."},
+{"c": "film", "d": 2, "i": "film", "q": "Ako sa volá kaviareň v seriáli Priatelia?", "a": ["Central Perk", "Monk’s Café", "The Coffee Bean", "Luke’s Diner"], "f": "Seriál sa vysielal v rokoch 1994 – 2004."},
+{"c": "film", "d": 1, "i": "book", "q": "Podľa kníh ktorého autora vznikol seriál Hra o tróny?", "a": ["George R. R. Martin", "J. R. R. Tolkien", "Stephen King", "Andrzej Sapkowski"], "f": "Knižná séria sa volá Pieseň ľadu a ohňa."},
+{"c": "film", "d": 2, "i": "film", "q": "Akú profesiu mal Walter White na začiatku seriálu Breaking Bad?", "a": ["Učiteľ chémie", "Lekárnik", "Policajt", "Právnik"], "f": "Seriál sa odohráva v meste Albuquerque v Novom Mexiku."},
+{"c": "film", "d": 2, "i": "note", "q": "V ktorom meste sa koná hudobný festival Pohoda?", "a": ["Trenčín", "Piešťany", "Bratislava", "Nitra"], "f": "Festival sa koná na letisku v Trenčíne."},
+{"c": "film", "d": 1, "i": "note", "q": "Koľko strún má klasická gitara?", "a": ["6", "4", "5", "8"], "f": "Basová gitara má zvyčajne 4 struny."},
+{"c": "film", "d": 1, "i": "note", "q": "Ktorý hudobník z Jamajky preslávil reggae?", "a": ["Bob Marley", "Jimi Hendrix", "Ray Charles", "Stevie Wonder"], "f": "Jeho skupina sa volala The Wailers."},
+{"c": "film", "d": 2, "i": "book", "q": "Ktorý americký spevák a skladateľ dostal v roku 2016 Nobelovu cenu za literatúru?", "a": ["Bob Dylan", "Bruce Springsteen", "Leonard Cohen", "Paul Simon"], "f": "Cenu dostal za nové básnické vyjadrenie v americkej piesni."},
+{"c": "film", "d": 2, "i": "note", "q": "V ktorom roku sa konal legendárny festival Woodstock?", "a": ["1969", "1959", "1975", "1981"], "f": "Na farmu v štáte New York prišlo približne 400 000 ľudí."},
+{"c": "film", "d": 1, "i": "film", "q": "Kto hral hlavnú úlohu vo filme Forrest Gump?", "a": ["Tom Hanks", "Kevin Costner", "Robin Williams", "Jim Carrey"], "f": "Hanks za ňu dostal Oscara dva roky po sebe za rôzne filmy."},
+{"c": "film", "d": 2, "i": "film", "q": "Kto režíroval film Krstný otec?", "a": ["Francis Ford Coppola", "Martin Scorsese", "Steven Spielberg", "Quentin Tarantino"], "f": "Film z roku 1972 vznikol podľa románu Maria Puza."},
+{"c": "lmms", "d": 1, "i": "trophy", "q": "Ktorý klub vyhral Pohár majstrov európskych klubov a Ligu majstrov najviac ráz?", "a": ["Real Madrid", "AC Miláno", "Bayern Mníchov", "Liverpool"], "f": "Real Madrid má v tejto súťaži jasne najviac titulov."},
+{"c": "lmms", "d": 2, "i": "trophy", "q": "Kto vyhral prvý ročník Pohára majstrov európskych klubov v sezóne 1955/56?", "a": ["Real Madrid", "Benfica Lisabon", "AC Miláno", "Stade de Reims"], "f": "Vo finále v Paríži zdolal Stade de Reims 4:3."},
+{"c": "lmms", "d": 2, "i": "trophy", "q": "Koľko prvých ročníkov PMEK vyhral Real Madrid za sebou?", "a": ["5", "3", "4", "6"], "f": "Real vyhral každý ročník od roku 1956 do roku 1960."},
+{"c": "lmms", "d": 1, "i": "trophy", "q": "Ktorý tím vo finále Ligy majstrov 2005 v Istanbule otočil stav 0:3?", "a": ["Liverpool", "AC Miláno", "Chelsea", "Juventus"], "f": "Liverpool vyrovnal na 3:3 a vyhral v penaltovom rozstrele."},
+{"c": "lmms", "d": 2, "i": "trophy", "q": "S ktorým klubom prehral Manchester United finále Ligy majstrov v rokoch 2009 aj 2011?", "a": ["Barcelona", "Real Madrid", "Bayern Mníchov", "Inter Miláno"], "f": "Barcelona vtedy hrala pod vedením trénera Pepa Guardiolu."},
+{"c": "lmms", "d": 3, "i": "note", "q": "Kto upravil hudbu hymny Ligy majstrov?", "a": ["Tony Britten", "Hans Zimmer", "Andrew Lloyd Webber", "Vangelis"], "f": "Hymna z roku 1992 vychádza z diela Georga Friedricha Händela."},
+{"c": "lmms", "d": 1, "i": "ball", "q": "Kto je najlepším strelcom v histórii Ligy majstrov?", "a": ["Cristiano Ronaldo", "Lionel Messi", "Robert Lewandowski", "Raúl González"], "f": "Ronaldo strelil v Lige majstrov 140 gólov."},
+{"c": "lmms", "d": 2, "i": "trophy", "q": "Koho porazil Bayern Mníchov vo finále Ligy majstrov 2020 v Lisabone?", "a": ["Paríž Saint-Germain", "Barcelona", "Chelsea", "Juventus"], "f": "Finále skončilo 1:0, gól strelil Kingsley Coman."},
+{"c": "lmms", "d": 1, "i": "trophy", "q": "Ktorý anglický klub získal svoju prvú Ligu majstrov v roku 2023?", "a": ["Manchester City", "Arsenal", "Tottenham Hotspur", "Newcastle United"], "f": "City zdolal vo finále v Istanbule Inter Miláno 1:0."},
+{"c": "lmms", "d": 2, "i": "trophy", "q": "Ktorý klub získal svoju prvú Ligu majstrov v roku 2025?", "a": ["Paríž Saint-Germain", "Arsenal", "Atlético Madrid", "Inter Miláno"], "f": "PSG vo finále v Mníchove deklasoval Inter Miláno."},
+{"c": "lmms", "d": 3, "i": "ball", "q": "Akým výsledkom vyhral Paríž Saint-Germain finále Ligy majstrov 2025?", "a": ["5:0", "2:1", "3:0", "4:2"], "f": "Je to najvyššie víťazstvo vo finále v histórii súťaže."},
+{"c": "lmms", "d": 1, "i": "globe", "q": "Ktorá krajina usporiadala a zároveň vyhrala prvé majstrovstvá sveta v roku 1930?", "a": ["Uruguaj", "Brazília", "Taliansko", "Argentína"], "f": "Vo finále v Montevideu zdolal Uruguaj Argentínu 4:2."},
+{"c": "lmms", "d": 1, "i": "trophy", "q": "Ktorá krajina má najviac titulov majstra sveta vo futbale?", "a": ["Brazília", "Nemecko", "Taliansko", "Argentína"], "f": "Brazília sa stala majstrom sveta päťkrát."},
+{"c": "lmms", "d": 1, "i": "trophy", "q": "Kto vyhral majstrovstvá sveta 2022 v Katare?", "a": ["Argentína", "Francúzsko", "Chorvátsko", "Brazília"], "f": "Finále proti Francúzsku rozhodol až penaltový rozstrel."},
+{"c": "lmms", "d": 2, "i": "ball", "q": "Kto strelil hetrik vo finále MS 2022?", "a": ["Kylian Mbappé", "Lionel Messi", "Ángel Di María", "Antoine Griezmann"], "f": "Mbappé bol prvý hráč od roku 1966, ktorý strelil hetrik vo finále MS."},
+{"c": "lmms", "d": 2, "i": "person", "q": "Kto je najlepším strelcom v histórii majstrovstiev sveta?", "a": ["Miroslav Klose", "Ronaldo", "Pelé", "Lionel Messi"], "f": "Nemecký útočník strelil na štyroch šampionátoch 16 gólov."},
+{"c": "lmms", "d": 1, "i": "globe", "q": "Ktoré tri krajiny usporadúvajú majstrovstvá sveta 2026?", "a": ["USA, Kanada a Mexiko", "USA, Brazília a Argentína", "Španielsko, Portugalsko a Maroko", "Kanada, Mexiko a Kolumbia"], "f": "Finále sa hrá na štadióne MetLife pri New Yorku."},
+{"c": "lmms", "d": 2, "i": "ball", "q": "Koľko tímov hrá na majstrovstvách sveta 2026?", "a": ["48", "32", "40", "64"], "f": "Je to prvý šampionát s 48 tímami, predtým ich hralo 32."},
+{"c": "lmms", "d": 1, "i": "person", "q": "Kto na MS 1986 strelil gól „Božou rukou“?", "a": ["Diego Maradona", "Pelé", "Lionel Messi", "Mario Kempes"], "f": "V tom istom zápase proti Anglicku strelil aj legendárny sólový gól."},
+{"c": "lmms", "d": 2, "i": "person", "q": "Ktorý francúzsky hráč bol vo finále MS 2006 vylúčený po údere hlavou do súpera?", "a": ["Zinedine Zidane", "Thierry Henry", "Patrick Vieira", "Franck Ribéry"], "f": "Zidane udrel hlavou Taliana Marca Materazziho, Taliansko potom vyhralo na penalty."},
+{"c": "lmms", "d": 1, "i": "trophy", "q": "Ktorá krajina vyhrala majstrovstvá sveta 2010?", "a": ["Španielsko", "Holandsko", "Nemecko", "Brazília"], "f": "Víťazný gól vo finále strelil Andrés Iniesta."},
+{"c": "lmms", "d": 2, "i": "ball", "q": "Akým výsledkom zdolalo Nemecko Brazíliu v semifinále MS 2014?", "a": ["7:1", "4:0", "3:1", "5:2"], "f": "Brazília prehrala na domácom šampionáte najvyššie v histórii."},
+{"c": "lmms", "d": 2, "i": "ball", "q": "Ktorého obhajcu titulu vyradilo Slovensko zo skupiny na MS 2010?", "a": ["Taliansko", "Francúzsko", "Nemecko", "Brazíliu"], "f": "Slovensko vyhralo v Johannesburgu 3:2, dva góly dal Róbert Vittek."},
+{"c": "lmms", "d": 2, "i": "person", "q": "Koľko titulov majstra sveta získal Pelé?", "a": ["3", "2", "4", "1"], "f": "Pelé vyhral MS v rokoch 1958, 1962 a 1970."},
+{"c": "lmms", "d": 1, "i": "globe", "q": "Ktorá krajina usporiadala majstrovstvá sveta 2018?", "a": ["Rusko", "Katar", "Brazília", "Nemecko"], "f": "Titul vtedy získalo Francúzsko."},
+{"c": "lmms", "d": 2, "i": "trophy", "q": "Ako sa volala pôvodná trofej pre majstrov sveta vo futbale?", "a": ["Pohár Julesa Rimeta", "Pohár Henriho Delaunaya", "Zlatá Niké", "Pohár FIFA"], "f": "Brazília si ho natrvalo ponechala po treťom titule v roku 1970."},
+{"c": "lmms", "d": 1, "i": "trophy", "q": "Ktorá krajina vyhrala majstrovstvá sveta 1966 na domácej pôde?", "a": ["Anglicko", "Nemecko", "Brazília", "Taliansko"], "f": "Vo finále vo Wembley zdolala Západné Nemecko 4:2."},
+{"c": "lmms", "d": 3, "i": "person", "q": "Ktorý obranca AC Miláno skóroval vo finále Ligy majstrov 2005 už v prvej minúte?", "a": ["Paolo Maldini", "Alessandro Nesta", "Cafu", "Jaap Stam"], "f": "Je to najrýchlejší gól vo finále Ligy majstrov."},
+{"c": "lmms", "d": 2, "i": "trophy", "q": "Akú prezývku má trofej Ligy majstrov?", "a": ["Ušatá", "Zlatý kalich", "Strieborná misa", "Džbán"], "f": "Prezývku dostala podľa veľkých uší po stranách."},
+{"c": "lmms", "d": 2, "i": "trophy", "q": "Proti komu vyhrala Chelsea svoju prvú Ligu majstrov v roku 2012?", "a": ["Bayern Mníchov", "Barcelona", "Manchester United", "Real Madrid"], "f": "Chelsea vyhrala v Mníchove v penaltovom rozstrele."},
+{"c": "food", "d": 1, "i": "food", "q": "Z ktorej krajiny pochádza pizza?", "a": ["Taliansko", "Grécko", "Francúzsko", "Španielsko"], "f": "Za kolísku pizze sa považuje Neapol."},
+{"c": "food", "d": 1, "i": "food", "q": "Z ktorej krajiny pochádza sushi?", "a": ["Japonsko", "Čína", "Kórea", "Thajsko"], "f": "Základom je ochutená varená ryža."},
+{"c": "food", "d": 1, "i": "food", "q": "Z ktorej krajiny pochádza paella?", "a": ["Španielsko", "Taliansko", "Portugalsko", "Mexiko"], "f": "Paella pochádza z oblasti okolo Valencie."},
+{"c": "food", "d": 1, "i": "food", "q": "Z ktorej krajiny pochádza guláš?", "a": ["Maďarsko", "Rakúsko", "Poľsko", "Rumunsko"], "f": "Názov pochádza z maďarského slova gulyás, teda pastier dobytka."},
+{"c": "food", "d": 1, "i": "food", "q": "Z ktorého mesta pochádza obľúbený rezeň Wiener Schnitzel?", "a": ["Viedeň", "Berlín", "Mníchov", "Zürich"], "f": "Pravý viedenský rezeň je z teľacieho mäsa."},
+{"c": "food", "d": 1, "i": "food", "q": "Z ktorej krajiny pochádzajú tacos?", "a": ["Mexiko", "Španielsko", "Argentína", "Peru"], "f": "Základom je kukuričná alebo pšeničná placka tortilla."},
+{"c": "food", "d": 2, "i": "food", "q": "Z ktorej krajiny pochádza kimči?", "a": ["Kórea", "Japonsko", "Vietnam", "Thajsko"], "f": "Kimči je pikantne kvasená zelenina, najčastejšie čínska kapusta."},
+{"c": "food", "d": 1, "i": "food", "q": "Čo je hlavnou surovinou guacamole?", "a": ["Avokádo", "Paradajka", "Uhorka", "Cícer"], "f": "Guacamole pochádza z Mexika."},
+{"c": "food", "d": 1, "i": "food", "q": "Z čoho sa vyrába hummus?", "a": ["Z cíceru", "Zo šošovice", "Z fazule", "Z hrachu"], "f": "Cícer sa mieša so sezamovou pastou tahini, citrónom a cesnakom."},
+{"c": "food", "d": 1, "i": "food", "q": "Z čoho sa vyrába tofu?", "a": ["Zo sóje", "Z ryže", "Z pšenice", "Z kukurice"], "f": "Tofu vzniká zrážaním sójového mlieka."},
+{"c": "food", "d": 2, "i": "food", "q": "Ktoré korenie je podľa hmotnosti najdrahšie na svete?", "a": ["Šafran", "Vanilka", "Kardamón", "Škorica"], "f": "Na kilogram šafranu treba ručne natrhať blizny z viac ako 100 000 kvetov."},
+{"c": "food", "d": 2, "i": "food", "q": "Z akého mlieka sa vyrába syr Parmigiano Reggiano?", "a": ["Kravské", "Ovčie", "Kozie", "Byvolie"], "f": "Zreje najmenej 12 mesiacov, často aj 24 a viac."},
+{"c": "food", "d": 1, "i": "food", "q": "Z ktorej krajiny pochádza syr feta?", "a": ["Grécko", "Taliansko", "Turecko", "Bulharsko"], "f": "Feta sa vyrába najmä z ovčieho mlieka."},
+{"c": "food", "d": 2, "i": "globe", "q": "Ktorá krajina je najväčším producentom kávy na svete?", "a": ["Brazília", "Kolumbia", "Vietnam", "Etiópia"], "f": "Brazília dodáva približne tretinu svetovej produkcie kávy."},
+{"c": "food", "d": 2, "i": "food", "q": "Čo je matcha?", "a": ["Práškový zelený čaj z Japonska", "Mexická čokoládová omáčka", "Indická zmes korenia", "Thajská rezancová polievka"], "f": "Matcha sa šľahá bambusovou metličkou."},
+{"c": "food", "d": 1, "i": "food", "q": "Ktorá zelenina dáva boršču červenú farbu?", "a": ["Cvikla", "Mrkva", "Paradajka", "Červená kapusta"], "f": "Boršč je tradičný najmä na Ukrajine a vo východnej Európe."},
+{"c": "food", "d": 2, "i": "food", "q": "Ktorý syr patrí do tiramisu?", "a": ["Mascarpone", "Mozzarella", "Ricotta", "Gorgonzola"], "f": "Tiramisu po taliansky znamená „vytiahni ma hore“."},
+{"c": "food", "d": 1, "i": "food", "q": "Z ktorej krajiny pochádza pad thai?", "a": ["Thajsko", "Vietnam", "Indonézia", "Čína"], "f": "Ide o restované ryžové rezance s vajcom, arašidmi a krevetami alebo tofu."},
+{"c": "food", "d": 1, "i": "food", "q": "Ktorá krajina je známa jedlom fish and chips?", "a": ["Spojené kráľovstvo", "Írsko", "Nórsko", "Austrália"], "f": "Vyprážaná ryba s hranolčekmi sa tradične predávala zabalená v novinách."},
+{"c": "food", "d": 1, "i": "food", "q": "Z ktorej krajiny pochádzajú pierogi?", "a": ["Poľsko", "Rusko", "Česko", "Litva"], "f": "Sú to plnené cestoviny podobné našim pirohom."},
+{"c": "food", "d": 2, "i": "food", "q": "Z ktorej kuchyne pochádza baklava?", "a": ["Turecká", "Talianska", "Francúzska", "Indická"], "f": "Baklava je lístkové cesto s orechmi zaliate sirupom alebo medom."},
+{"c": "food", "d": 3, "i": "food", "q": "Čo znamená francúzske slovo croissant?", "a": ["Rastúci mesiac (polmesiac)", "Maslové cesto", "Ranné pečivo", "Malá koruna"], "f": "Pečivo dostalo názov podľa svojho tvaru."},
+{"c": "food", "d": 1, "i": "food", "q": "Z čoho sa vyrába čokoláda?", "a": ["Z kakaových bôbov", "Z kávových zŕn", "Zo škorice", "Z karobu"], "f": "Kakaovník pochádza z tropickej Ameriky."},
+{"c": "food", "d": 2, "i": "food", "q": "Z akej rastliny sa tradične vyrába wasabi?", "a": ["Z japonského chrenu", "Z horčice", "Z hrachu", "Zo zázvoru"], "f": "V obchodoch je často náhrada z obyčajného chrenu a horčice."},
+{"c": "food", "d": 1, "i": "food", "q": "Čo je ramen?", "a": ["Japonská rezancová polievka", "Kórejský ryžový koláč", "Čínska knedľa", "Indický chlieb"], "f": "Najznámejšie druhy sú s vývarom shoyu, miso alebo tonkotsu."},
+{"c": "food", "d": 1, "i": "food", "q": "Z ktorej krajiny pochádza šampanské?", "a": ["Francúzsko", "Taliansko", "Španielsko", "Nemecko"], "f": "Názov šampanské smie mať len víno z oblasti Champagne."},
+{"c": "food", "d": 2, "i": "food", "q": "Ktorá krajina je známa národným jedlom haggis?", "a": ["Škótsko", "Írsko", "Wales", "Island"], "f": "Haggis sa tradične podáva na Burnsovu noc."},
+{"c": "food", "d": 2, "i": "food", "q": "Z ktorého regiónu pochádza kuskus?", "a": ["Zo severnej Afriky", "Z Indie", "Z Južnej Ameriky", "Zo Škandinávie"], "f": "Kuskus je obľúbený najmä v Maroku, Alžírsku a Tunisku."},
+{"c": "food", "d": 2, "i": "food", "q": "Ktoré korenie dáva kari žltú farbu?", "a": ["Kurkuma", "Paprika", "Šafran", "Rasca"], "f": "Kurkuma je koreň rastliny príbuznej zázvoru."},
+{"c": "food", "d": 2, "i": "food", "q": "V ktorom meste vzniklo v roku 1842 pivo typu pils?", "a": ["Plzeň", "Mníchov", "Budějovice", "Brno"], "f": "Prvý ležiak plzenského typu uvaril bavorský sládok Josef Groll."}];
+
+Q.push(...Q5);
+const CATS=[['org','Organizácie'],['lid','Predstavitelia'],['osb','Osobnosti'],['svet','Svet a vlajky'],['his','História'],['trade','Trading a investovanie'],['sport','Šport'],['epl','Man United a Tottenham'],['mat','Maturita 2026'],['sk','Slovensko'],['veda','Veda a technika'],['film','Film a hudba'],['lmms','Liga majstrov a MS'],['food','Jedlo a kuchyne sveta']];
+const CC={org:'#3b8cff',lid:'#e0236e',osb:'#9b5cff',svet:'#13b583',his:'#f08a12',trade:'#c9930a',sport:'#ff4d2e',epl:'#da291c',mat:'#00a6a6',sk:'#1f5fd6',veda:'#06b6d4',film:'#db2777',lmms:'#4f46e5',food:'#65a30d'};
 /* fotky na pozadie počas odpočtu: PHOTOS.sekcia = ['photos/sekcia/1.jpg', ...] */
 const PHOTOS={"sport":["photos/sport/1.jpg","photos/sport/2.jpg","photos/sport/3.jpg","photos/sport/4.jpg","photos/sport/5.jpg","photos/sport/6.jpg","photos/sport/7.jpg","photos/sport/8.jpg","photos/sport/9.jpg","photos/sport/10.jpg","photos/sport/11.jpg","photos/sport/12.jpg","photos/sport/13.jpg","photos/sport/14.jpg"],"trade":["photos/trade/1.jpg","photos/trade/2.jpg","photos/trade/3.jpg","photos/trade/4.jpg","photos/trade/5.jpg","photos/trade/6.jpg","photos/trade/7.jpg","photos/trade/8.jpg","photos/trade/9.jpg","photos/trade/10.jpg"],"org":["photos/org/1.jpg","photos/org/2.jpg","photos/org/3.jpg","photos/org/4.jpg","photos/org/5.jpg","photos/org/6.jpg","photos/org/7.jpg","photos/org/8.jpg","photos/org/9.jpg","photos/org/10.jpg"],"lid":["photos/lid/1.jpg","photos/lid/2.jpg","photos/lid/3.jpg","photos/lid/4.jpg","photos/lid/5.jpg","photos/lid/6.jpg","photos/lid/7.jpg","photos/lid/8.jpg","photos/lid/9.jpg","photos/lid/10.jpg"],"osb":["photos/osb/1.jpg","photos/osb/2.jpg","photos/osb/3.jpg","photos/osb/4.jpg","photos/osb/5.jpg","photos/osb/6.jpg","photos/osb/7.jpg","photos/osb/8.jpg","photos/osb/9.jpg","photos/osb/10.jpg"],"svet":["photos/svet/1.jpg","photos/svet/2.jpg","photos/svet/3.jpg","photos/svet/4.jpg","photos/svet/5.jpg","photos/svet/6.jpg","photos/svet/7.jpg","photos/svet/8.jpg","photos/svet/9.jpg","photos/svet/10.jpg"],"his":["photos/his/1.jpg","photos/his/2.jpg","photos/his/3.jpg","photos/his/4.jpg","photos/his/5.jpg","photos/his/6.jpg","photos/his/7.jpg","photos/his/8.jpg","photos/his/9.jpg","photos/his/10.jpg"]};
 const PHOTO_SUB={ball:[0,6],trophy:[0,6],puck:[6,10],car:[10,14]};
@@ -1291,6 +1443,11 @@ Object.assign(ICON,{
  puck:()=>`<g ${S}><path d="M40 30l50 110c4 8 12 12 20 12h52" stroke-width="7"/><path d="M162 140v24h-52c-12 0-22-6-28-16" stroke-width="3"/><ellipse cx="62" cy="160" rx="34" ry="11"/><path d="M28 160v10c0 6 16 11 34 11s34-5 34-11v-10" /></g>`,
  trophy:()=>`<g ${S}><path d="M64 30h72v40c0 26-16 46-36 46S64 96 64 70z"/><path d="M64 44H36c0 26 12 40 32 42M136 44h28c0 26-12 40-32 42"/><path d="M100 116v26M76 172h48l-6-30H82z"/><path d="M84 54l8 8 16-18" stroke-width="2.5"/></g>`,
  car:()=>`<g ${S}><path d="M18 120h30l14-16h40l10-12h24l8 12h28l10 16h0v12H18z"/><path d="M150 92l14-6h18v14"/><path d="M18 108h18v12"/><circle cx="54" cy="134" r="16"/><circle cx="148" cy="134" r="16"/><circle cx="54" cy="134" r="5"/><circle cx="148" cy="134" r="5"/><path d="M110 104h-6l-4-8" stroke-width="2"/><path d="M20 170h40M80 170h40M140 170h40" stroke-width="3" opacity=".6"/></g>`
+});
+Object.assign(ICON,{
+ castle:()=>`<g ${S}><path d="M30 176V96h20v-20h14v20h22V60h28v36h22V76h14v20h20v80z"/><path d="M30 96v-14h10v14M60 76v-12h10v12M86 60V44l14-14 14 14v16M130 76v-12h10v12M160 96v-14h10v14"/><path d="M86 176v-34a14 14 0 0 1 28 0v34"/><path d="M100 30V14l18 6-18 6" /><rect x="52" y="116" width="12" height="16"/><rect x="136" y="116" width="12" height="16"/></g>`,
+ film:()=>`<g ${S}><rect x="26" y="52" width="148" height="96" rx="8"/><path d="M26 72h148M26 128h148"/><path d="M44 52v20M70 52v20M96 52v20M122 52v20M148 52v20M44 128v20M70 128v20M96 128v20M122 128v20M148 128v20"/><polygon points="88,84 118,100 88,116" fill="currentColor" fill-opacity=".35"/><path d="M60 40l14-22M100 40V16M140 40l-14-22" stroke-width="2"/></g>`,
+ food:()=>`<g ${S}><ellipse cx="100" cy="128" rx="74" ry="20"/><path d="M34 122c0-40 30-66 66-66s66 26 66 66"/><path d="M100 56V44"/><circle cx="100" cy="38" r="7"/><path d="M70 40c-6-10 6-16 0-26M130 40c-6-10 6-16 0-26" stroke-width="2"/><path d="M60 162h80"/></g>`
 });
 
 
@@ -1449,13 +1606,53 @@ SCENES.trading=function(c,W,H,R){skyG(c,W,H,['#0a0424','#1a0a4a','#0a2a5a','#041
   for(let k=0;k<3;k++){const y=H*(.25+k*.22);c.strokeStyle=['rgba(255,210,60,.5)','rgba(59,228,255,.45)','rgba(255,61,127,.45)'][k];c.setLineDash([8,8]);c.beginPath();c.moveTo(0,y);c.lineTo(W,y);c.stroke()}c.setLineDash([]);
   c.font=`bold ${Math.round(H*.05)}px "Share Tech Mono",monospace`;['NQ','ES','EUR/USD','BTC','DAX','GOLD'].forEach((t,k)=>{c.fillStyle=`rgba(255,255,255,${.06+R()*.08})`;c.fillText(t,R()*W*.85,R()*H*.9+H*.05)})};
 Object.assign(SCENE_OF,{chart:'trading',candle:'trading',bull:'trading',bear:'trading',shield:'trading',target:'trading',ball:'stadium',trophy:'stadium',puck:'rink',car:'racetrack'});
+SCENES.castle=function(c,W,H,R){const p=R()<.5?PALS.sunset:PALS.dusk;skyG(c,W,H,p);const sx=W*(.15+R()*.7);glow(c,sx,H*.42,H*.45,'rgba(255,200,140,.8)');glow(c,sx,H*.42,H*.07,'rgba(255,245,220,1)');
+  for(let k=0;k<5;k++)cloud(c,R()*W,H*(.08+R()*.25),60+R()*90,.22);
+  peaks(c,W,H,H*.58,H*.2,'#6a4f9e',R,7);
+  const hx=W*(.35+R()*.3),hy=H*.6,hs=Math.min(W,H)*.26;
+  c.fillStyle='#2a1d4a';c.beginPath();c.moveTo(hx-hs*2.4,H);c.quadraticCurveTo(hx-hs*.8,hy-hs*.15,hx,hy-hs*.1);c.quadraticCurveTo(hx+hs*.9,hy-hs*.15,hx+hs*2.6,H);c.fill();
+  const base=hy-hs*.08,col='#1a1233';c.fillStyle=col;
+  c.fillRect(hx-hs*.9,base-hs*.35,hs*1.8,hs*.36);
+  const tower=(x,w,h,roof)=>{c.fillRect(x-w/2,base-h,w,h);if(roof){c.beginPath();c.moveTo(x-w*.65,base-h);c.lineTo(x,base-h-w*1.2);c.lineTo(x+w*.65,base-h);c.fill()}else{for(let k=0;k<4;k++)c.fillRect(x-w/2+k*w/3.4,base-h-w*.18,w/6,w*.18)}};
+  tower(hx-hs*.85,hs*.26,hs*.75,true);tower(hx+hs*.85,hs*.26,hs*.62,false);tower(hx,hs*.34,hs*1.05,true);tower(hx-hs*.35,hs*.2,hs*.55,false);tower(hx+hs*.4,hs*.22,hs*.7,true);
+  for(let k=0;k<14;k++)c.fillRect(hx-hs*.9+k*hs*.13,base-hs*.42,hs*.06,hs*.08);
+  c.fillStyle='rgba(255,210,120,.9)';for(let k=0;k<9;k++){const x=hx-hs*.8+R()*hs*1.6,y=base-hs*(.12+R()*.5);c.fillRect(x,y,hs*.03,hs*.05)}
+  glow(c,hx,base-hs*.4,hs*.9,'rgba(255,190,120,.12)');
+  c.fillStyle='#0d0920';for(let x=-10;x<W+20;x+=8+R()*12){const h=26+R()*50,y=H*.94+R()*H*.05;c.beginPath();c.moveTo(x,y-h);c.lineTo(x-h*.22,y);c.lineTo(x+h*.22,y);c.fill()}c.fillRect(0,H*.97,W,H*.03)};
+SCENES.cinema=function(c,W,H,R){skyG(c,W,H,['#07020f','#1a0630','#2a0a40','#12031f']);
+  const cols=['rgba(255,61,127,.45)','rgba(59,228,255,.4)','rgba(255,210,60,.45)','rgba(160,92,255,.45)'];
+  for(let k=0;k<4;k++){const x=W*(.1+k*.27),a=(R()-.5)*.5;c.save();c.translate(x,0);c.rotate(a);const g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,cols[k]);g.addColorStop(1,'rgba(0,0,0,0)');c.fillStyle=g;c.beginPath();c.moveTo(-8,0);c.lineTo(8,0);c.lineTo(W*.12,H);c.lineTo(-W*.12,H);c.fill();c.restore();glow(c,x,0,60,'rgba(255,255,255,.8)')}
+  c.fillStyle='#5a0d22';for(let x=0;x<W;x+=W/24){const g=c.createLinearGradient(x,0,x+W/24,0);g.addColorStop(0,'#3a0616');g.addColorStop(.5,'#8a1630');g.addColorStop(1,'#3a0616');c.fillStyle=g;c.fillRect(x,0,W/24+1,H*.12)}
+  [[0,1],[W,-1]].forEach(([x0,s])=>{for(let k=0;k<6;k++){const g=c.createLinearGradient(x0+s*k*W*.025,0,x0+s*(k+1)*W*.025,0);g.addColorStop(0,'#4a0a1c');g.addColorStop(.5,'#9a1c38');g.addColorStop(1,'#4a0a1c');c.fillStyle=g;c.fillRect(Math.min(x0+s*k*W*.025,x0+s*(k+1)*W*.025),0,W*.025,H*.8)}});
+  c.fillStyle='#1a0d2a';c.fillRect(0,H*.78,W,H*.22);const sg=c.createLinearGradient(0,H*.72,0,H*.8);sg.addColorStop(0,'#3a2050');sg.addColorStop(1,'#1a0d2a');c.fillStyle=sg;c.fillRect(0,H*.72,W,H*.08);
+  glow(c,W*.5,H*.74,H*.35,'rgba(255,220,150,.35)');
+  const fy=H*(.25+R()*.2),fh=H*.11;c.save();c.translate(W*.5,fy);c.rotate(-.08);c.fillStyle='rgba(20,20,30,.85)';c.fillRect(-W*.7,-fh/2,W*1.4,fh);
+  for(let x=-W*.7;x<W*.7;x+=fh*.32){c.fillStyle='rgba(255,255,255,.75)';c.fillRect(x,-fh*.44,fh*.16,fh*.12);c.fillRect(x,fh*.32,fh*.16,fh*.12)}
+  for(let x=-W*.7;x<W*.7;x+=fh*1.3){c.fillStyle=['#3be4ff','#ff3d7f','#ffd23f','#7a5cff'][R()*4|0];c.globalAlpha=.35;c.fillRect(x+fh*.1,-fh*.28,fh*1.1,fh*.56)}c.globalAlpha=1;c.restore();
+  c.font=`${Math.round(H*.07)}px serif`;for(let k=0;k<10;k++){c.fillStyle=`rgba(255,255,255,${.12+R()*.2})`;c.fillText(['♪','♫','♬','★'][R()*4|0],R()*W,H*(.15+R()*.55))}
+  for(let k=0;k<160;k++){c.fillStyle='rgba(8,4,16,.9)';const x=R()*W,y=H*.84+R()*H*.16;c.beginPath();c.arc(x,y,H*.025,Math.PI,0);c.fill()}};
+SCENES.food=function(c,W,H,R){skyG(c,W,H,['#2a0f06','#5a2410','#8a3a16','#3a1608']);
+  glow(c,W*.5,H*.1,H*.6,'rgba(255,200,120,.45)');
+  for(let k=0;k<5;k++){const x=W*(.1+k*.2);c.strokeStyle='rgba(255,220,160,.4)';c.lineWidth=2;c.beginPath();c.moveTo(x,0);c.lineTo(x,H*.12);c.stroke();glow(c,x,H*.14,70,'rgba(255,210,130,.9)');c.fillStyle='#ffd88a';c.beginPath();c.arc(x,H*.14,8,0,7);c.fill()}
+  const tg=c.createLinearGradient(0,H*.5,0,H);tg.addColorStop(0,'#6b3a1c');tg.addColorStop(1,'#2a1408');c.fillStyle=tg;c.fillRect(0,H*.5,W,H*.5);
+  c.strokeStyle='rgba(0,0,0,.18)';c.lineWidth=2;for(let y=H*.52;y<H;y+=H*.06){c.beginPath();c.moveTo(0,y);c.lineTo(W,y+(R()-.5)*6);c.stroke()}
+  c.fillStyle='rgba(180,30,40,.35)';for(let x=0;x<W;x+=W/10)for(let y=H*.5;y<H;y+=H/10)if(((x/(W/10)|0)+(y/(H/10)|0))%2)c.fillRect(x,y,W/10,H/10);
+  const dish=(x,y,s,top)=>{c.fillStyle='rgba(0,0,0,.35)';c.beginPath();c.ellipse(x,y+s*.12,s*1.05,s*.32,0,0,7);c.fill();c.fillStyle='#f4efe6';c.beginPath();c.ellipse(x,y,s,s*.3,0,0,7);c.fill();c.fillStyle='#d8d0c2';c.beginPath();c.ellipse(x,y,s*.72,s*.21,0,0,7);c.fill();
+    top.forEach(([col,n,r])=>{for(let k=0;k<n;k++){c.fillStyle=col;const a=R()*6.28,d=R()*s*.55;c.beginPath();c.ellipse(x+Math.cos(a)*d,y+Math.sin(a)*d*.28,r*s,r*s*.6,0,0,7);c.fill()}});
+    for(let k=0;k<3;k++){c.strokeStyle='rgba(255,255,255,.25)';c.lineWidth=3;c.beginPath();const sx=x+(k-1)*s*.25;c.moveTo(sx,y-s*.15);c.bezierCurveTo(sx-s*.15,y-s*.4,sx+s*.15,y-s*.55,sx,y-s*.8);c.stroke()}};
+  const s=Math.min(W,H)*.14;
+  dish(W*.22,H*.68,s,[['#e8402a',14,.09],['#f3d36b',10,.07],['#3a8a2a',8,.05]]);
+  dish(W*.52,H*.62,s*1.1,[['#f5c542',30,.06],['#c0601a',12,.08]]);
+  dish(W*.8,H*.72,s*.95,[['#2a6a2a',12,.08],['#e86a2a',10,.07],['#ffffff',8,.05]]);
+    glow(c,W*.5,H*.7,H*.4,'rgba(255,200,120,.15)')};
+Object.assign(SCENE_OF,{castle:'castle',film:'cinema',food:'food'});
 
 
 /* ===== FOTKY POČAS ODPOČTU ===== */
 const PH={cur:0,els:[$('photoA'),$('photoB')]};
 const PRE={};
 function preload(src){if(!src)return Promise.resolve();if(!PRE[src]){const im=new Image();im.decoding='async';im.src=src;PRE[src]=(im.decode?im.decode():new Promise(r=>{im.onload=im.onerror=r})).catch(()=>{})}return PRE[src]}
-function photoFor(q){let list=q&&PHOTOS[q.c==='epl'?'sport':q.c];if(!list||!list.length)return null;if(q.c==='epl'){list=PHOTOS.sport.slice(0,6)}else if(q.c==='sport'&&PHOTO_SUB[q.i]){const[a,b]=PHOTO_SUB[q.i];list=list.slice(a,b)}return list[hashS(q.q)%list.length]}
+function photoFor(q){let list=q&&PHOTOS[(q.c==='epl'||q.c==='lmms')?'sport':q.c];if(!list||!list.length)return null;if(q.c==='epl'||q.c==='lmms'){list=PHOTOS.sport.slice(0,6)}else if(q.c==='sport'&&PHOTO_SUB[q.i]){const[a,b]=PHOTO_SUB[q.i];list=list.slice(a,b)}return list[hashS(q.q)%list.length]}
 function showPhotoSrc(src){if(PH.src===src&&PH.els[PH.cur].classList.contains('on'))return;PH.src=src;const el=PH.els[1-PH.cur];el.style.backgroundImage=`linear-gradient(rgba(12,8,34,.28),rgba(12,8,34,.42)),url("${src}")`;el.classList.add('on');PH.els[PH.cur].classList.remove('on');PH.cur=1-PH.cur}
 function hidePhoto(){PH.src=null;PH.els.forEach(e=>e.classList.remove('on'))}
 
@@ -1704,8 +1901,8 @@ $('answers').addEventListener('pointerout',e=>{const b=e.target.closest('.ans');
 
 /* ===== NASTAVENIA ===== */
 const st={cats:new Set(CATS.map(c=>c[0])),count:10,diff:'all'};
-try{const p=JSON.parse(localStorage.getItem('hq_prefs3')||'null');if(p){st.cats=new Set(p.cats.filter(c=>CATNAME[c]));if(!st.cats.size)st.cats=new Set(CATS.map(c=>c[0]));if(p.v!==2){st.cats.add('epl');st.cats.add('mat')}st.count=p.count||10;st.diff=p.diff||'all'}}catch(e){}
-function savePrefs(){try{localStorage.setItem('hq_prefs3',JSON.stringify({v:2,cats:[...st.cats],count:st.count,diff:st.diff}))}catch(e){}}
+try{const p=JSON.parse(localStorage.getItem('hq_prefs3')||'null');if(p){st.cats=new Set(p.cats.filter(c=>CATNAME[c]));if(!st.cats.size)st.cats=new Set(CATS.map(c=>c[0]));if((p.v||0)<2){st.cats.add('epl');st.cats.add('mat')}if((p.v||0)<3)['sk','veda','film','lmms','food'].forEach(c=>st.cats.add(c));st.count=p.count||10;st.diff=p.diff||'all'}}catch(e){}
+function savePrefs(){try{localStorage.setItem('hq_prefs3',JSON.stringify({v:3,cats:[...st.cats],count:st.count,diff:st.diff}))}catch(e){}}
 function chip(name,type,val,label,checked){return `<label class="chip"><input type="${type}" name="${name}" value="${val}" ${checked?'checked':''}><span>${label}</span></label>`}
 $('cats').innerHTML=CATS.map(([k,n])=>chip('cat','checkbox',k,n+' ('+Q.filter(q=>q.c===k).length+')',st.cats.has(k))).join('');
 [...$('cats').querySelectorAll('.chip')].forEach((el,k)=>el.querySelector('span').style.setProperty('--cc',CC[CATS[k][0]]));
